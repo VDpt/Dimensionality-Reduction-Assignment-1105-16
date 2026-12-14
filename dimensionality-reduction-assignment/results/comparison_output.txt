@@ -1,0 +1,9 @@
+Digits (1797, 64): baseline (all 64 features) k-NN CV accuracy = 0.944
+
+Method             k=2   k=9/10
+PCA              0.514    0.888
+LDA              0.622    0.931
+ICA              0.433    0.848
+UMAP             0.924    0.937
+Autoencoder      0.613    0.889
+t-SNE*           0.954        -   (*fitted on all data; visualisation only)

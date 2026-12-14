@@ -1,0 +1,15 @@
+Wine dataset: 178 samples x 13 features
+
+Method                         #feat   CV acc   Selected features
+----------------------------------------------------------------------------------------------------
+All features (baseline)           13    0.989   (all)
+Variance threshold (raw, 0.1)     10    0.967   alcohol, malic_acid, alcalinity_of_ash, magnesium, total_phenols, flavanoids, proanthocyanins, color_intensity, od280/od315_of_diluted_wines, proline
+Correlation filter (0.8)          12    0.989   alcohol, malic_acid, ash, alcalinity_of_ash, magnesium, total_phenols, nonflavanoid_phenols, proanthocyanins, color_intensity, hue, od280/od315_of_diluted_wines, proline
+ANOVA F-test (k=5)                 5    0.961   flavanoids, proline, od280/od315_of_diluted_wines, alcohol, color_intensity
+Mutual information (k=5)           5    0.961   flavanoids, proline, color_intensity, od280/od315_of_diluted_wines, alcohol
+Chi-square (k=5)                   5    0.961   proline, od280/od315_of_diluted_wines, flavanoids, color_intensity, alcohol
+RFE (k=5)                          5    0.972   alcohol, flavanoids, color_intensity, hue, proline
+Forward selection (k=5)            5    0.978   alcohol, flavanoids, hue, od280/od315_of_diluted_wines, proline
+Backward elimination (k=5)         5    0.972   alcohol, ash, hue, od280/od315_of_diluted_wines, proline
+Lasso / L1 (C=0.1)                10    0.983   alcohol, malic_acid, ash, alcalinity_of_ash, flavanoids, proanthocyanins, color_intensity, hue, od280/od315_of_diluted_wines, proline
+Random forest (top 5)              5    0.961   proline, flavanoids, color_intensity, od280/od315_of_diluted_wines, alcohol
