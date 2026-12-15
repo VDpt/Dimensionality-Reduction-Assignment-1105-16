@@ -1,7 +1,7 @@
 # Dimensionality Reduction - Individual Assignment
 
 **Course:** Fundamentals of Machine Learning - Chapter 4 (Unsupervised Learning)
-**Student:** _<your name / ID>_ &nbsp;|&nbsp; Wollo University, Kombolcha Institute of Technology, Software Engineering Dept.
+**Student:** _<kalid mohammed / 1105/16>_ &nbsp;|&nbsp; Wollo University, Kombolcha Institute of Technology, Software Engineering Dept.
 
 This repository answers the assignment questions:
 
